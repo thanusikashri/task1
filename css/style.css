@@ -1,0 +1,38 @@
+body {
+    background: lightpink;
+}
+
+p {
+    color: darkmagenta;
+}
+
+h1 {
+    border: 2px dashed darkslateblue;
+    width: 50%;
+    color: blueviolet;
+    font-style: italic;
+    padding: 0.5em;
+}
+
+h2, h3 {
+    font-family: monospace;
+    color: aquamarine;
+}
+
+li span {
+    text-transform: uppercase;
+    background-color: lightcoral;
+}
+
+ol {
+    color: darkcyan;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+ul {
+    font-size: large;
+    color: darkred;
+}
+ small {
+    color: darkgoldenrod;
+ }
